@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>新闻与资源 | 允孚电子</title>
+    <link rel="stylesheet" href="assets/css/base.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="page__header">
+        <div class="announcement">
+          欢迎访问允孚电子，智能芯片与边缘计算方案提供商。
+        </div>
+        <div class="topbar">
+          <a class="brand" href="index.html" aria-label="允孚电子首页">
+            <span class="brand__logo">HY</span>
+            <span class="brand__text">
+              <span class="brand__name">允孚电子</span>
+              <span class="brand__tagline">智能芯片 · 定制服务</span>
+            </span>
+          </a>
+          <nav class="nav" data-nav>
+            <a href="index.html">首页</a>
+            <a href="products.html">产品中心</a>
+            <a href="solutions.html">应用方案</a>
+            <a href="news.html">新闻与资源</a>
+            <a href="about.html">关于我们</a>
+            <a href="contact.html">联系我们</a>
+          </nav>
+          <button
+            class="mobile-toggle"
+            type="button"
+            aria-label="展开导航"
+            data-nav-toggle
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 6H20M4 12H20M4 18H14"
+                stroke="#1a4b8c"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="page__main">
+        <div class="breadcrumbs">
+          <a href="index.html">首页</a> / 新闻与资源
+        </div>
+
+        <section class="section section--tight" data-news-page>
+          <div class="composer">
+            <h1 class="section__title">新闻与资源</h1>
+            <p class="section__lead">
+              每日同步佰维、新洁能、泰科天润、芯力特等合作品牌官方资讯，精选应用案例、产品发布与生态合作动态。
+            </p>
+
+            <div class="news-controls">
+              <label class="news-controls__item">
+                <span>合作品牌</span>
+                <select data-news-brand>
+                  <option value="all">全部品牌</option>
+                </select>
+              </label>
+              <label class="news-controls__item">
+                <span>关键词</span>
+                <input
+                  type="search"
+                  placeholder="搜索新闻标题"
+                  data-news-search
+                  autocomplete="off"
+                />
+              </label>
+            </div>
+            <p class="news-status" data-news-status></p>
+          </div>
+
+          <div class="news-layout">
+            <div class="news-list" data-news-list></div>
+            <div class="news-empty" data-news-empty hidden>
+              <p>暂未找到符合条件的新闻，请更换品牌或关键词后重试。</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--alt">
+          <div class="composer">
+            <h2 class="section__title">资料下载与技术分享</h2>
+            <p class="section__lead">
+              如需品牌资料、参考设计或样品申请，请联系商务团队，我们将在 24 小时内反馈可用资源。
+            </p>
+            <div class="resource-card">
+              <div>
+                <h3>热门资料</h3>
+                <ul class="list-check">
+                  <li>功率器件选型手册（SiC / MOSFET / IGBT）</li>
+                  <li>边缘 AI 终端方案设计指南</li>
+                  <li>工业视觉模组软硬件调试笔记</li>
+                </ul>
+              </div>
+              <div>
+                <h3>获取方式</h3>
+                <p>
+                  发送邮件至 <a href="mailto:sales@yfun-tech.com">sales@yfun-tech.com</a>，
+                  说明项目背景与所需资料类型，技术支持团队将开启共享渠道。
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="page__footer">
+        <div class="footer-inner">
+          <div>
+            <div class="brand">
+              <span class="brand__logo">HY</span>
+              <span class="brand__text">
+                <span class="brand__name">允孚电子</span>
+                <span class="brand__tagline">智能芯片 · 定制服务</span>
+              </span>
+            </div>
+            <p>
+              专注 AI 推理、边缘计算与车规级芯片的设计与交付，为智能终端、汽车电子及工业物联网提供定制化算力平台。
+            </p>
+          </div>
+          <div>
+            <h3 class="footer__title">产品中心</h3>
+            <div class="footer__links">
+              <a href="products.html">AI 推理 SoC</a>
+              <a href="products.html">边缘计算模组</a>
+              <a href="products.html">车规级 MCU</a>
+              <a href="products.html">高速互连芯片</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="footer__title">解决方案</h3>
+            <div class="footer__links">
+              <a href="solutions.html">智能终端</a>
+              <a href="solutions.html">自动驾驶</a>
+              <a href="solutions.html">工业物联网</a>
+              <a href="solutions.html">数据中心</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="footer__title">联系我们</h3>
+            <div class="footer__links">
+              <a href="contact.html">商务合作</a>
+              <a href="contact.html">获取方案</a>
+              <a href="news.html">资料订阅</a>
+              <a href="about.html">公司介绍</a>
+            </div>
+          </div>
+          <div class="footer__bottom">
+            © <span id="year"></span> 允孚电子 | 粤ICP备00000000号
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <template id="news-card-template">
+      <article class="news-card">
+        <div class="news-card__badge" data-card-brand></div>
+        <h3 class="news-card__title">
+          <a href="#" target="_blank" rel="noopener" data-card-link>新闻标题</a>
+        </h3>
+        <p class="news-card__summary" data-card-summary></p>
+        <div class="news-card__meta">
+          <span data-card-date></span>
+          <span data-card-source>允孚电子合作品牌</span>
+        </div>
+      </article>
+    </template>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

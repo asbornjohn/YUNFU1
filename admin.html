@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>后台管理 | 允孚电子</title>
+    <link rel="stylesheet" href="assets/css/base.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="page__header">
+        <div class="topbar">
+          <a class="brand" href="index.html" aria-label="允孚电子首页">
+            <span class="brand__logo">HY</span>
+            <span class="brand__text">
+              <span class="brand__name">允孚电子</span>
+              <span class="brand__tagline">智能芯片 · 定制服务</span>
+            </span>
+          </a>
+          <div class="nav admin-nav">
+            <span data-admin-user>未登录</span>
+            <button type="button" class="btn-outline btn-small" data-admin-logout hidden>
+              退出登录
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="page__main admin-main">
+        <section class="admin-card" data-admin-login>
+          <h1 class="section__title">后台登录</h1>
+          <p class="section__lead">请输入后台账号密码，默认账号为 admin。</p>
+          <form class="form-grid" data-login-form>
+            <label>
+              <span>用户名</span>
+              <input type="text" name="username" autocomplete="username" required />
+            </label>
+            <label>
+              <span>密码</span>
+              <input type="password" name="password" autocomplete="current-password" required />
+            </label>
+            <button type="submit" class="btn-primary">登录</button>
+            <p class="form-status" data-login-status></p>
+          </form>
+        </section>
+
+        <section class="admin-dashboard" data-admin-dashboard hidden>
+          <div class="admin-actions">
+            <div>
+              <h1 class="section__title">允孚电子内容管理</h1>
+              <p class="section__lead">
+                登录后可编辑“新闻与资源”“关于我们”“联系我们”模块内容，并手动触发新闻同步。
+              </p>
+            </div>
+            <div class="admin-actions__buttons">
+              <button type="button" class="btn-outline btn-small" data-sync-all>
+                同步全部品牌新闻
+              </button>
+              <button type="button" class="btn-outline btn-small" data-change-password>
+                修改密码
+              </button>
+            </div>
+          </div>
+
+          <div class="admin-grid">
+            <section class="admin-card">
+              <h2>关于我们内容</h2>
+              <form class="form-grid" data-about-form>
+                <label>
+                  <span>使命宣言</span>
+                  <input type="text" name="mission" />
+                </label>
+                <label>
+                  <span>愿景目标</span>
+                  <input type="text" name="vision" />
+                </label>
+                <label class="form-full">
+                  <span>公司介绍正文</span>
+                  <textarea name="body" rows="8" placeholder="支持换行分段"></textarea>
+                </label>
+                <div class="form-full">
+                  <div class="admin-subtitle">
+                    <span>发展里程碑</span>
+                    <button type="button" class="btn-outline btn-extra-small" data-add-timeline>
+                      新增里程碑
+                    </button>
+                  </div>
+                  <div class="admin-repeat" data-timeline-list></div>
+                </div>
+                <div class="form-full">
+                  <div class="admin-subtitle">
+                    <span>图片展示</span>
+                    <button type="button" class="btn-outline btn-extra-small" data-add-media>
+                      新增图片
+                    </button>
+                  </div>
+                  <div class="admin-repeat" data-media-list></div>
+                </div>
+                <button type="submit" class="btn-primary form-full">保存关于我们</button>
+                <p class="form-status" data-about-status></p>
+              </form>
+            </section>
+
+            <section class="admin-card">
+              <h2>联系方式</h2>
+              <form class="form-grid" data-contact-form>
+                <label class="form-full">
+                  <span>公司名称</span>
+                  <input type="text" name="company_name" />
+                </label>
+                <label>
+                  <span>联系人</span>
+                  <input type="text" name="contact_person" />
+                </label>
+                <label>
+                  <span>职务</span>
+                  <input type="text" name="contact_title" />
+                </label>
+                <label>
+                  <span>联系电话</span>
+                  <input type="text" name="phone" />
+                </label>
+                <label>
+                  <span>邮箱</span>
+                  <input type="email" name="email" />
+                </label>
+                <label class="form-full">
+                  <span>办公地址</span>
+                  <input type="text" name="address" />
+                </label>
+                <label class="form-full">
+                  <span>地图嵌入链接</span>
+                  <input type="text" name="map_embed_url" placeholder="Google / 高德地图 iframe 链接" />
+                </label>
+                <label class="form-full">
+                  <span>受理时间说明</span>
+                  <input type="text" name="hotline_hours" />
+                </label>
+                <button type="submit" class="btn-primary form-full">保存联系方式</button>
+                <p class="form-status" data-contact-status></p>
+              </form>
+            </section>
+
+            <section class="admin-card">
+              <h2>品牌与新闻配置</h2>
+              <div class="admin-subtitle">
+                <span>合作品牌列表</span>
+                <button type="button" class="btn-outline btn-extra-small" data-refresh-brands>
+                  刷新列表
+                </button>
+              </div>
+              <div class="brand-list" data-brand-list></div>
+
+              <div class="admin-divider"></div>
+              <h3>新增品牌</h3>
+              <form class="form-grid" data-brand-form>
+                <label>
+                  <span>品牌名称</span>
+                  <input type="text" name="name" required />
+                </label>
+                <label>
+                  <span>唯一标识（slug）</span>
+                  <input type="text" name="slug" required />
+                </label>
+                <label>
+                  <span>资讯解析方式</span>
+                  <select name="parser">
+                    <option value="google-news">Google News 关键词</option>
+                    <option value="rss">RSS 地址</option>
+                    <option value="html">自定义页面解析</option>
+                  </select>
+                </label>
+                <label class="form-full">
+                  <span>关键词 / RSS / HTML 配置（JSON）</span>
+                  <textarea
+                    name="parser_config"
+                    rows="3"
+                    placeholder='{"keyword":"品牌关键词"}'
+                  ></textarea>
+                </label>
+                <label class="form-full">
+                  <span>新闻源地址（可选）</span>
+                  <input type="text" name="news_feed_url" />
+                </label>
+                <label>
+                  <span>启用</span>
+                  <select name="is_active">
+                    <option value="1">是</option>
+                    <option value="0">否</option>
+                  </select>
+                </label>
+                <button type="submit" class="btn-outline form-full">添加品牌</button>
+                <p class="form-status" data-brand-status></p>
+              </form>
+            </section>
+          </div>
+        </section>
+      </main>
+
+      <footer class="page__footer">
+        <div class="footer-inner">
+          <div>
+            <div class="brand">
+              <span class="brand__logo">HY</span>
+              <span class="brand__text">
+                <span class="brand__name">允孚电子</span>
+                <span class="brand__tagline">智能芯片 · 定制服务</span>
+              </span>
+            </div>
+            <p>后台页面仅供允孚电子团队内部使用，请妥善保管登录信息。</p>
+          </div>
+          <div class="footer__bottom">
+            © <span id="year"></span> 允孚电子 内容管理后台
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <template id="timeline-item-template">
+      <div class="repeat-item">
+        <label>
+          <span>年份</span>
+          <input type="text" data-timeline-year />
+        </label>
+        <label>
+          <span>事件标题</span>
+          <input type="text" data-timeline-title />
+        </label>
+        <label class="form-full">
+          <span>摘要</span>
+          <textarea rows="2" data-timeline-details></textarea>
+        </label>
+        <button type="button" class="btn-outline btn-extra-small" data-remove-item>删除</button>
+      </div>
+    </template>
+
+    <template id="media-item-template">
+      <div class="repeat-item">
+        <label class="form-full">
+          <span>图片地址</span>
+          <input type="text" data-media-url placeholder="https://..." />
+        </label>
+        <label class="form-full">
+          <span>图片说明</span>
+          <input type="text" data-media-caption />
+        </label>
+        <label>
+          <span>排序</span>
+          <input type="number" data-media-sort />
+        </label>
+        <button type="button" class="btn-outline btn-extra-small" data-remove-item>删除</button>
+      </div>
+    </template>
+
+    <template id="brand-item-template">
+      <article class="brand-item" data-brand-id>
+        <header>
+          <h4 data-brand-name>品牌名称</h4>
+          <span data-brand-slug></span>
+        </header>
+        <div class="brand-item__grid">
+          <label>
+            <span>解析方式</span>
+            <select data-brand-parser>
+              <option value="google-news">Google News</option>
+              <option value="rss">RSS</option>
+              <option value="html">HTML</option>
+            </select>
+          </label>
+          <label>
+            <span>启用</span>
+            <select data-brand-active>
+              <option value="1">是</option>
+              <option value="0">否</option>
+            </select>
+          </label>
+          <label class="form-full">
+            <span>关键词 / 配置（JSON）</span>
+            <textarea rows="3" data-brand-config></textarea>
+          </label>
+          <label class="form-full">
+            <span>新闻源地址</span>
+            <input type="text" data-brand-feed />
+          </label>
+        </div>
+        <div class="brand-item__actions">
+          <button type="button" class="btn-outline btn-extra-small" data-save-brand>保存</button>
+          <button type="button" class="btn-outline btn-extra-small" data-sync-brand>同步新闻</button>
+        </div>
+        <p class="form-status" data-brand-message></p>
+      </article>
+    </template>
+
+    <script src="assets/js/admin.js"></script>
+  </body>
+</html>

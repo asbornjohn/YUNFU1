@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>产品中心 | 允孚电子</title>
+    <link rel="stylesheet" href="assets/css/base.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="page__header">
+        <div class="announcement">
+          欢迎访问允孚电子，智能芯片与边缘计算方案提供商。
+        </div>
+        <div class="topbar">
+          <a class="brand" href="index.html" aria-label="允孚电子首页">
+            <span class="brand__logo">HY</span>
+            <span class="brand__text">
+              <span class="brand__name">允孚电子</span>
+              <span class="brand__tagline">智能芯片 · 定制服务</span>
+            </span>
+          </a>
+          <nav class="nav" data-nav>
+            <a href="index.html">首页</a>
+            <a href="products.html">产品中心</a>
+            <a href="solutions.html">应用方案</a>
+            <a href="news.html">新闻与资源</a>
+            <a href="about.html">关于我们</a>
+            <a href="contact.html">联系我们</a>
+          </nav>
+          <button
+            class="mobile-toggle"
+            type="button"
+            aria-label="展开导航"
+            data-nav-toggle
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 6H20M4 12H20M4 18H14"
+                stroke="#1a4b8c"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="page__main">
+        <div class="breadcrumbs">
+          <a href="index.html">首页</a> / 产品中心
+        </div>
+        <section class="section">
+          <div class="products-panel">
+            <div class="products-header">
+              <h1 class="section__title">芯片品牌矩阵</h1>
+              <p class="section__lead">
+                汇聚佰维存储、新洁能、芯力特、杰华特、泰科天润、紫光同芯、维安半导体、格科微等优质品牌，覆盖存储、功率、MCU、电源管理及图像传感领域。使用筛选与搜索即可快速找到合适品牌并联系咨询。
+              </p>
+            </div>
+            <div class="products-filters">
+              <div class="products-categories" data-product-categories></div>
+              <div class="products-search">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm9-1-3.5-3.5"
+                    stroke="#1a4b8c"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                <input
+                  type="search"
+                  placeholder="搜索品牌、品类或关键词"
+                  aria-label="搜索品牌"
+                  data-product-search
+                />
+              </div>
+            </div>
+            <div class="products-tags" data-product-tags></div>
+            <div class="products-grid" data-product-list></div>
+            <div class="products-empty" data-product-empty hidden>
+              暂无匹配的品牌，请调整筛选条件或更换关键词。
+            </div>
+            <div class="products-pagination" data-product-pagination>
+              <button type="button" data-product-prev>上一页</button>
+              <span data-product-page-info>第 1 页</span>
+              <button type="button" data-product-next>下一页</button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="page__footer">
+        <div class="footer-inner">
+          <div>
+            <div class="brand">
+              <span class="brand__logo">HY</span>
+              <span class="brand__text">
+                <span class="brand__name">允孚电子</span>
+                <span class="brand__tagline">智能芯片 · 定制服务</span>
+              </span>
+            </div>
+            <p>
+              专注 AI 推理、边缘计算与车规级芯片的设计与交付，为智能终端、汽车电子及工业物联网提供定制化算力平台。
+            </p>
+          </div>
+          <div>
+            <h3 class="footer__title">产品中心</h3>
+            <div class="footer__links">
+              <a href="products.html">AI 推理 SoC</a>
+              <a href="products.html">边缘计算模组</a>
+              <a href="products.html">车规级 MCU</a>
+              <a href="products.html">高速互连芯片</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="footer__title">解决方案</h3>
+            <div class="footer__links">
+              <a href="solutions.html">智能终端</a>
+              <a href="solutions.html">自动驾驶</a>
+              <a href="solutions.html">工业物联网</a>
+              <a href="solutions.html">数据中心</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="footer__title">联系我们</h3>
+            <div class="footer__links">
+              <a href="contact.html">商务合作</a>
+              <a href="contact.html">获取方案</a>
+              <a href="news.html">下载中心</a>
+              <a href="about.html">公司介绍</a>
+            </div>
+          </div>
+          <div class="footer__bottom">
+            © <span id="year"></span> 允孚电子 | 粤ICP备00000000号
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="assets/js/storage.js" defer></script>
+    <script src="assets/js/products.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>
